@@ -1,0 +1,171 @@
+body{
+    background-color: darkolivegreen;
+    margin: 5px;
+    padding: 5px;
+}
+
+/* GRID PRINCIPAL (computadora) */
+.padre{
+    background-color: green;
+    display: grid;
+    grid-column-gap: 5px;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+
+    grid-template-areas:
+        "caja1 caja1 caja1"
+        "caja2 caja3 caja4"
+        "caja5 caja5 caja6"
+        "caja5 caja5 caja7"
+        "caja5 caja5 caja8"
+        "caja9 caja10 caja12"
+        "caja9 caja11 caja12";
+}
+
+/* CAJAS */
+
+.caja1{background:white;grid-area:caja1;margin:5px;padding:5px;}
+.caja2{background:red;grid-area:caja2;margin:5px;padding:5px;}
+.caja3{background:yellow;grid-area:caja3;margin:5px;padding:5px;}
+.caja4{background:yellowgreen;grid-area:caja4;margin:5px;padding:5px;}
+.caja5{background:grey;grid-area:caja5;margin:5px;padding:5px;}
+.caja6{background:blue;grid-area:caja6;margin:5px;padding:5px;}
+.caja7{background:blueviolet;grid-area:caja7;margin:5px;padding:5px;}
+.caja8{background:brown;grid-area:caja8;margin:5px;padding:5px;}
+.caja9{background:black;grid-area:caja9;margin:5px;padding:5px;}
+.caja10{background:white;grid-area:caja10;margin:5px;padding:5px;}
+.caja11{background:maroon;grid-area:caja11;margin:5px;padding:5px;}
+.caja12{background:chocolate;grid-area:caja12;margin:5px;padding:5px;}
+
+/* MUÑECO */
+
+.c1{
+    background-color: chocolate;
+    position: absolute;
+    left: 350px;
+    top: 230px;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+}
+
+.c2{
+    background-color: chocolate;
+    position: absolute;
+    left: 450px;
+    top:230px;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+}
+
+.c3{
+    background-color: chocolate;
+    position: absolute;
+    left: 380px;
+    top: 260px;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.c4{
+    background-color: chocolate;
+    position: absolute;
+    left: 360px;
+    top: 360px;
+    width: 140px;
+    height: 140px;
+    border-radius: 100%;
+}
+
+/* OJOS */
+
+.ojo1{
+    background-color: black;
+    position: absolute;
+    left: 30px;
+    top: 35px;
+    width:10px;
+    height:10px;
+    border-radius:100%;
+}
+
+.ojo2{
+    background-color: black;
+    position: absolute;
+    left: 60px;
+    top: 35px;
+    width:10px;
+    height:10px;
+    border-radius:100%;
+}
+
+/* BOCA */
+
+.boca{
+    background-color: black;
+    position: absolute;
+    left: 40px;
+    top: 60px;
+    width:20px;
+    height:20px;
+    border-radius:100%;
+}
+@media (max-width: 900px){
+
+.padre{
+
+grid-template-columns: 1fr 1fr;
+
+grid-template-areas:
+
+"caja1 caja1"
+"caja2 caja3"
+"caja4 caja4"
+"caja5 caja5"
+"caja6 caja7"
+"caja8 caja8"
+"caja9 caja10"
+"caja11 caja12";
+
+}
+
+/* ajustar muñeco */
+
+.c1{left:150px;}
+.c2{left:230px;}
+.c3{left:170px;}
+.c4{left:160px;}
+
+}
+@media (max-width: 600px){
+
+.padre{
+
+grid-template-columns: 1fr;
+
+grid-template-areas:
+
+"caja1"
+"caja2"
+"caja3"
+"caja4"
+"caja5"
+"caja6"
+"caja7"
+"caja8"
+"caja9"
+"caja10"
+"caja11"
+"caja12";
+}
+.c1{left:40%;}
+.c2{left:55%;}
+.c3{left:45%;}
+.c4{left:42%;}
+
+}
+
